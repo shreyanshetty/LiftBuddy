@@ -58,3 +58,11 @@ The frontend runs on `http://localhost:5173` and proxies API calls to `http://lo
 - `PATCH /api/profile/preferences`
 - `GET /api/analytics`
 - `GET /api/analytics/:lift?timeframe=1m|3m|6m|1y|all`
+
+## Dependencies
+
+This project depends on the **Hevy API**.
+
+> A **Hevy Pro subscription** is required to use this app, as API access is limited to Pro users.
+
+Please ensure your account has an active subscription before using this project.
